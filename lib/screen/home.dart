@@ -3,10 +3,16 @@ import "package:lab2/components/block.dart";
 import "package:lab2/components/mood_selector.dart";
 
 class HomePage extends StatelessWidget {
-  const HomePage({super.key, required this.isDarkMode, required this.onToggleTheme});
-
   final bool isDarkMode;
   final void Function() onToggleTheme;
+  final Widget bottomNavigationBar;
+
+  const HomePage({
+    super.key,
+    required this.isDarkMode,
+    required this.onToggleTheme,
+    required this.bottomNavigationBar,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -109,6 +115,7 @@ class HomePage extends StatelessWidget {
           ),
         ),
       ),
+      bottomNavigationBar: bottomNavigationBar,
     );
   }
 }
